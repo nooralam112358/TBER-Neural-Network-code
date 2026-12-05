@@ -22,14 +22,14 @@ The main objectives of the study were:
 - To examine how network architecture and input-feature selection affect classification performance.
 - To investigate whether neural networks can reproduce the statistical properties obtained from shell-model calculations.
 
-The published study considered six nuclear model spaces:
+The published study considered six model spaces:
 
-- \((f_{7/2})^4\)
-- \((h_{11/2})^4\)
-- \(^{18}\mathrm{Ne}\)
-- \(^{20}\mathrm{Ne}\)
-- \(^{22}\mathrm{Ne}\)
-- \(^{46}\mathrm{Ca}\)
+1. (f7/2)^4
+2. (h11/2)^4
+3. 18Ne
+4. 20Ne
+5. 22Ne
+6. 46Ca
 
 Approximately 100,000 TBRE samples were used in the published study.
 
