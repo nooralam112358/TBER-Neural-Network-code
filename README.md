@@ -24,12 +24,12 @@ The main objectives of the study were:
 
 The published study considered six model spaces:
 
-1. (f7/2)^4
-2. (h11/2)^4
-3. 18Ne
-4. 20Ne
-5. 22Ne
-6. 46Ca
+1. (f₇/₂)⁴
+2. (h₁₁/₂)⁴
+3. ¹⁸Ne
+4. ²⁰Ne
+5. ²²Ne
+6. ⁴⁶Ca
 
 Approximately 100,000 TBRE samples were used in the published study.
 
