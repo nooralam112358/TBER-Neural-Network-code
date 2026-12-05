@@ -51,7 +51,7 @@ The fully connected network was selected as the adopted model. Although the BNN 
 This repository presents selected computational notebooks associated with the TBRE component of the collaborative research. The included materials focus on data preparation, binary classification experiments, MLP configurations and Bayesian neural-network implementation.
 
 ```text
-TBER-Neural-Network/
+TBER-Neural-Network-code/
 │
 ├── 01_Data_Preparation/
 │   ├── j11_data_preparation.ipynb
